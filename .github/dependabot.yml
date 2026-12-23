@@ -13,6 +13,9 @@ updates:
     commit-message:
       prefix: "chore(deps)"
     groups:
+      # These only work when they share the same major.
+      babel:
+        patterns: ["@babel/*"]
       npm-minor-patch:
         update-types: [minor, patch]
 
