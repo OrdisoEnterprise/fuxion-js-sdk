@@ -1,0 +1,2 @@
+# Example JWT in the OpenAPI schema, copied from the fastapi-users documentation. It is not a credential.
+28b6f0548b606e894b3744652b4ff561d69a2c63:schemas/fuxion-server-0.1.0.json:jwt:735

@@ -21,3 +21,13 @@
 #docs/*.md
 # Then explicitly reverse the ignore rule for a single file:
 #!docs/README.md
+
+# Hand-written: the generator emits empty modules for anyOf models.
+src/model/Detail.js
+src/model/ValidationErrorLocInner.js
+
+# Maintained by hand: dependencies, build and CI configuration.
+package.json
+.babelrc
+mocha.opts
+.travis.yml
